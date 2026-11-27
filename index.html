@@ -1,0 +1,211 @@
+<!doctype html>
+<html lang="sw">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Digital Kings — Tovuti, Mifumo na Mitandao ya Kijamii | Arusha</title>
+<meta name="description" content="Digital Kings inajenga tovuti, mifumo ya biashara na kusimamia mitandao ya kijamii kwa kampuni za Tanzania na Afrika Mashariki. Jisajili upate mfano wa bure.">
+<meta property="og:title" content="Digital Kings — biashara yako, mtandaoni">
+<meta property="og:description" content="Tovuti · Mifumo · Mitandao ya kijamii. Jisajili upate mfano wa bure wa biashara yako.">
+<meta property="og:image" content="img/icon.png">
+<meta name="theme-color" content="#03251c">
+<link rel="icon" href="img/icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#03251c;--deep:#0b3d2e;--mint:#2fe38c;--mid:#0f8a5a;--paper:#eef5ef;--line:rgba(47,227,140,.22);--soft:rgba(238,245,239,.72)}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{font-family:"Plus Jakarta Sans",system-ui,sans-serif;background:var(--ink);color:var(--paper);line-height:1.55;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+header{position:sticky;top:0;z-index:20;background:rgba(3,37,28,.86);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:64px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:800;font-size:19px;letter-spacing:-.02em}
+.brand b{font-weight:300;color:var(--mint)}
+.brand svg{width:30px;height:30px}
+.nav nav{display:flex;gap:26px;font-size:14.5px;font-weight:500;color:var(--soft)}
+.nav nav a:hover{color:var(--mint)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;font:inherit;font-weight:700;font-size:15.5px;padding:13px 22px;border-radius:999px;border:1.5px solid var(--mint);background:var(--mint);color:var(--ink);cursor:pointer;transition:transform .15s,box-shadow .15s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 10px 30px rgba(47,227,140,.3)}
+.btn.ghost{background:transparent;color:var(--mint)}
+.btn.sm{padding:9px 16px;font-size:14px}
+@media(max-width:760px){.nav nav{display:none}}
+
+.hero{position:relative;padding:64px 0 72px;background:radial-gradient(900px 600px at 78% 40%,rgba(15,138,90,.5),transparent 65%)}
+.hero .wrap{display:grid;grid-template-columns:1.15fr .85fr;gap:36px;align-items:center}
+.eyebrow{display:inline-block;font-size:12.5px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--mint);border:1px solid var(--line);padding:7px 14px;border-radius:999px;margin-bottom:22px}
+h1{font-size:clamp(40px,6.4vw,76px);line-height:1.02;font-weight:800;letter-spacing:-.035em}
+h1 em,h2 em{font-style:normal;font-weight:300;color:var(--mint)}
+.lead{font-size:clamp(17px,1.7vw,20px);color:var(--soft);max-width:540px;margin:22px 0 30px}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.en{display:block;font-size:13.5px;color:rgba(238,245,239,.5);margin-top:18px}
+.stage{perspective:900px;display:grid;place-items:center;min-height:340px}
+.crown{width:min(300px,62vw);filter:drop-shadow(0 0 22px rgba(47,227,140,.75)) drop-shadow(0 0 70px rgba(47,227,140,.35));animation:spin 7s cubic-bezier(.6,0,.2,1) infinite}
+.crown path{fill:none;stroke:var(--mint);stroke-width:13;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:1200;stroke-dashoffset:1200;animation:draw 1.6s .2s ease-out forwards}
+@keyframes draw{to{stroke-dashoffset:0}}
+@keyframes spin{0%,55%{transform:rotateY(0) rotateX(0)}80%{transform:rotateY(372deg) rotateX(10deg)}90%{transform:rotateY(354deg)}100%{transform:rotateY(360deg)}}
+@media(prefers-reduced-motion:reduce){.crown{animation:none}.crown path{animation:none;stroke-dashoffset:0}}
+@media(max-width:860px){.hero{padding:36px 0 56px}.hero .wrap{grid-template-columns:1fr}.stage{order:-1;min-height:210px}.crown{width:170px}}
+
+section{padding:72px 0}
+.kicker{font-size:12.5px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--mint);margin-bottom:12px}
+h2{font-size:clamp(30px,4.2vw,48px);line-height:1.08;font-weight:800;letter-spacing:-.03em;max-width:720px}
+.sub{color:var(--soft);max-width:600px;margin-top:14px;font-size:17px}
+.grid4{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:40px}
+.card{border:1px solid var(--line);border-radius:22px;padding:26px 22px;background:linear-gradient(180deg,rgba(11,61,46,.75),rgba(11,61,46,.25))}
+.card .n{font-size:13px;font-weight:700;color:var(--mint);letter-spacing:.1em}
+.card h3{font-size:21px;font-weight:800;letter-spacing:-.02em;margin:14px 0 8px}
+.card p{font-size:15px;color:var(--soft)}
+@media(max-width:900px){.grid4{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:520px){.grid4{grid-template-columns:1fr}}
+
+.light{background:var(--paper);color:var(--ink)}
+.light .kicker{color:var(--mid)}.light h2 em{color:var(--mid)}.light .sub{color:rgba(3,37,28,.7)}
+.work{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:40px}
+.work figure{border-radius:18px;overflow:hidden;background:#fff;box-shadow:0 14px 40px rgba(3,37,28,.14);position:relative}
+.work img{display:block;width:100%;height:auto}
+.work figcaption{padding:12px 14px;font-size:14px;font-weight:700}
+.tag{position:absolute;bottom:10px;right:10px;background:var(--ink);color:var(--mint);font-size:11px;font-weight:700;letter-spacing:.08em;padding:5px 10px;border-radius:999px}
+.note{margin-top:22px;font-size:14px;color:rgba(3,37,28,.62)}
+@media(max-width:900px){.work{grid-template-columns:repeat(2,1fr)}}
+
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:40px;counter-reset:s}
+.step{border-top:2px solid var(--mint);padding-top:18px}
+.step:before{counter-increment:s;content:"0" counter(s);font-size:44px;font-weight:300;color:var(--mint);line-height:1}
+.step h3{font-size:20px;font-weight:800;margin:10px 0 6px}
+.step p{color:var(--soft);font-size:15.5px}
+@media(max-width:760px){.steps{grid-template-columns:1fr}}
+
+.join{background:radial-gradient(800px 500px at 15% 20%,rgba(15,138,90,.45),transparent 65%)}
+.join .wrap{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:start}
+.ticks{list-style:none;padding:0;margin-top:26px;display:grid;gap:12px}
+.ticks li{padding-left:30px;position:relative;color:var(--soft)}
+.ticks li:before{content:"";position:absolute;left:0;top:7px;width:16px;height:9px;border-left:2.5px solid var(--mint);border-bottom:2.5px solid var(--mint);transform:rotate(-45deg) scale(.8)}
+form{background:var(--paper);color:var(--ink);border-radius:26px;padding:28px 24px;display:grid;gap:15px;box-shadow:0 30px 80px rgba(0,0,0,.35)}
+form h3{font-size:23px;font-weight:800;letter-spacing:-.02em}
+label{display:grid;gap:6px;font-size:13.5px;font-weight:700}
+input,select,textarea{font:inherit;font-size:16px;font-weight:500;padding:13px 14px;border-radius:12px;border:1.5px solid rgba(3,37,28,.2);background:#fff;color:var(--ink);width:100%}
+input:focus,select:focus,textarea:focus{outline:3px solid rgba(47,227,140,.55);border-color:var(--mid)}
+textarea{min-height:84px;resize:vertical}
+form .btn{background:var(--ink);border-color:var(--ink);color:var(--mint);width:100%;font-size:16.5px;padding:15px}
+.fine{font-size:12.5px;color:rgba(3,37,28,.6);font-weight:500}
+.ok{display:none;background:#d9f7e6;border-radius:12px;padding:12px 14px;font-size:14.5px;font-weight:700}
+@media(max-width:860px){.join .wrap{grid-template-columns:1fr}}
+
+footer{border-top:1px solid var(--line);padding:30px 0 40px;font-size:14px;color:var(--soft)}
+footer .wrap{display:flex;flex-wrap:wrap;gap:14px;justify-content:space-between;align-items:center}
+footer a{color:var(--mint);font-weight:700}
+</style>
+</head>
+<body>
+<header><div class="wrap nav">
+  <a class="brand" href="#juu" aria-label="Digital Kings">
+    <svg viewBox="0 0 100 100" aria-hidden="true"><path d="M22 62V30l14 16 14-26 14 26 14-16v32Z M22 78h56" fill="none" stroke="#2fe38c" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    <span>Digital <b>Kings</b></span></a>
+  <nav><a href="#huduma">Huduma</a><a href="#mifano">Mifano</a><a href="#hatua">Jinsi tunavyofanya</a></nav>
+  <a class="btn sm" href="#jisajili">Jisajili</a>
+</div></header>
+
+<main id="juu">
+<section class="hero"><div class="wrap">
+  <div>
+    <span class="eyebrow">Arusha · Afrika Mashariki</span>
+    <h1>Wateja wako wako mtandaoni. <em>Biashara yako je?</em></h1>
+    <p class="lead">Tunajenga tovuti, mifumo ya biashara, na tunasimamia mitandao ya kijamii ya kampuni za Tanzania na Afrika Mashariki.</p>
+    <div class="cta">
+      <a class="btn" href="#jisajili">Jisajili — pata mfano wa bure</a>
+      <a class="btn ghost" href="#mifano">Ona mifano</a>
+    </div>
+    <span class="en">Websites, business systems and social media management for East African companies.</span>
+  </div>
+  <div class="stage">
+    <svg class="crown" viewBox="0 0 300 300" aria-hidden="true"><path d="M60 190V84l44 52 46-80 46 80 44-52v106Z"/><path d="M60 238h180"/></svg>
+  </div>
+</div></section>
+
+<section id="huduma"><div class="wrap">
+  <p class="kicker">Huduma</p>
+  <h2>Kila kitu cha kidijitali, <em>mahali pamoja.</em></h2>
+  <div class="grid4">
+    <div class="card"><span class="n">01</span><h3>Tovuti</h3><p>Tovuti ya kisasa inayofunguka haraka kwenye simu, yenye kitufe cha WhatsApp na booking.</p></div>
+    <div class="card"><span class="n">02</span><h3>Mifumo</h3><p>Mauzo, stoku, madeni na wateja kwenye skrini moja. Unaona biashara yako popote ulipo.</p></div>
+    <div class="card"><span class="n">03</span><h3>Mitandao ya kijamii</h3><p>Tunapanga, tunatengeneza na kuposti Instagram, TikTok na Facebook ya kampuni yako.</p></div>
+    <div class="card"><span class="n">04</span><h3>Logo na chapa</h3><p>Logo, rangi na muonekano mmoja unaotambulika kila mahali biashara yako inapoonekana.</p></div>
+  </div>
+</div></section>
+
+<section id="mifano" class="light"><div class="wrap">
+  <p class="kicker">Mifano</p>
+  <h2>Hivi ndivyo biashara yako <em>inavyoweza kuonekana.</em></h2>
+  <div class="work">
+    <figure><span class="tag">MFANO</span><img src="img/mfano_2.jpg" alt="Mfano wa tovuti ya mgahawa" loading="lazy"><figcaption>Tovuti ya mgahawa</figcaption></figure>
+    <figure><span class="tag">MFANO</span><img src="img/mfano_4.jpg" alt="Mfano wa mfumo wa duka" loading="lazy"><figcaption>Mfumo wa duka</figcaption></figure>
+    <figure><span class="tag">MFANO</span><img src="img/mfano_7.jpg" alt="Mfano wa tovuti ya lodge" loading="lazy"><figcaption>Tovuti ya lodge</figcaption></figure>
+    <figure><span class="tag">MFANO</span><img src="img/mfano_8.jpg" alt="Mfano wa majibu ya WhatsApp" loading="lazy"><figcaption>Majibu ya WhatsApp</figcaption></figure>
+  </div>
+  <p class="note">Hii ni mifano (concepts) tuliyobuni kuonyesha kazi yetu; majina ya biashara ni ya kubuni, si wateja halisi.</p>
+</div></section>
+
+<section id="hatua"><div class="wrap">
+  <p class="kicker">Jinsi tunavyofanya</p>
+  <h2>Hatua tatu, <em>bila usumbufu.</em></h2>
+  <div class="steps">
+    <div class="step"><h3>Jisajili</h3><p>Jaza fomu hapa chini: jina la biashara yako na unachohitaji.</p></div>
+    <div class="step"><h3>Pata mfano wa bure</h3><p>Tunakutumia WhatsApp mfano wa jinsi biashara yako inavyoweza kuonekana.</p></div>
+    <div class="step"><h3>Tunajenga</h3><p>Ukiupenda, tunakubaliana bei na muda, kisha tunaanza kazi.</p></div>
+  </div>
+</div></section>
+
+<section id="jisajili" class="join"><div class="wrap">
+  <div>
+    <p class="kicker">Jisajili</p>
+    <h2>Pata mfano wa bure wa <em>biashara yako.</em></h2>
+    <p class="sub">Jaza fomu. Itafungua WhatsApp ikiwa na ujumbe wako tayari, wewe unabonyeza "Tuma" tu.</p>
+    <ul class="ticks">
+      <li>Mfano ni bure, hakuna malipo ya kujisajili</li>
+      <li>Tunajibu kwa Kiswahili au Kiingereza</li>
+      <li>Hatuhifadhi taarifa zako kwenye tovuti hii</li>
+    </ul>
+  </div>
+  <form id="f" novalidate>
+    <h3>Fomu ya kujisajili</h3>
+    <label>Jina lako<input name="jina" autocomplete="name" required placeholder="mf. Neema Mollel"></label>
+    <label>Jina la biashara<input name="biashara" autocomplete="organization" required placeholder="mf. Duka la Vifaa"></label>
+    <label>Mji<input name="mji" autocomplete="address-level2" placeholder="mf. Arusha"></label>
+    <label>Unahitaji nini?
+      <select name="huduma">
+        <option>Tovuti</option><option>Mfumo wa biashara</option><option>Usimamizi wa mitandao ya kijamii</option><option>Logo na chapa</option><option>Sijui bado, nishaurini</option>
+      </select></label>
+    <label>Maelezo mafupi (si lazima)<textarea name="maelezo" placeholder="Tuambie kidogo kuhusu biashara yako"></textarea></label>
+    <button class="btn" type="submit">Tuma kwa WhatsApp</button>
+    <p class="ok" id="ok" role="status">WhatsApp imefunguliwa. Bonyeza "Tuma" ili tupate ujumbe wako.</p>
+    <p class="fine">Kwa kubonyeza, utapelekwa WhatsApp. Taarifa zako zinatumwa kwetu tu kupitia ujumbe huo.</p>
+  </form>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+  <span>© 2026 Digital Kings · Arusha, Tanzania</span>
+  <span><a href="https://www.tiktok.com/@digitalkings.tz" rel="noopener">TikTok @digitalkings.tz</a></span>
+</div></footer>
+
+<script>
+// WhatsApp number that receives sign-ups (international format, digits only)
+const WA = "255778681585";
+const f = document.getElementById("f");
+f.addEventListener("submit", e => {
+  e.preventDefault();
+  for (const el of [f.jina, f.biashara]) if (!el.value.trim()) { el.focus(); el.style.borderColor = "#c0392b"; return; }
+  const v = n => f[n].value.trim();
+  const lines = ["MFANO — Digital Kings", "Jina: " + v("jina"), "Biashara: " + v("biashara")];
+  if (v("mji")) lines.push("Mji: " + v("mji"));
+  lines.push("Nahitaji: " + v("huduma"));
+  if (v("maelezo")) lines.push("Maelezo: " + v("maelezo"));
+  window.open("https://wa.me/" + WA + "?text=" + encodeURIComponent(lines.join("\n")), "_blank", "noopener");
+  document.getElementById("ok").style.display = "block";
+});
+</script>
+</body>
+</html>
