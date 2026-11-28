@@ -63,13 +63,13 @@ h2{font-size:clamp(30px,4.2vw,48px);line-height:1.08;font-weight:800;letter-spac
 
 .light{background:var(--paper);color:var(--ink)}
 .light .kicker{color:var(--mid)}.light h2 em{color:var(--mid)}.light .sub{color:rgba(3,37,28,.7)}
-.work{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:40px}
+.work{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:40px}
 .work figure{border-radius:18px;overflow:hidden;background:#fff;box-shadow:0 14px 40px rgba(3,37,28,.14);position:relative}
-.work img{display:block;width:100%;height:auto}
-.work figcaption{padding:12px 14px;font-size:14px;font-weight:700}
-.tag{position:absolute;bottom:10px;right:10px;background:var(--ink);color:var(--mint);font-size:11px;font-weight:700;letter-spacing:.08em;padding:5px 10px;border-radius:999px}
+.work video{display:block;width:100%;height:auto;aspect-ratio:9/16;background:#03251c}
+.work figcaption{padding:12px 14px;font-size:14px;font-weight:700;display:flex;justify-content:space-between;align-items:center}
+.tag{background:var(--ink);color:var(--mint);font-size:11px;font-weight:700;letter-spacing:.08em;padding:5px 10px;border-radius:999px}
 .note{margin-top:22px;font-size:14px;color:rgba(3,37,28,.62)}
-@media(max-width:900px){.work{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:760px){.work{grid-template-columns:1fr;max-width:380px;margin-left:auto;margin-right:auto}}
 
 .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:40px;counter-reset:s}
 .step{border-top:2px solid var(--mint);padding-top:18px}
@@ -138,12 +138,11 @@ footer a{color:var(--mint);font-weight:700}
 
 <section id="mifano" class="light"><div class="wrap">
   <p class="kicker">Mifano</p>
-  <h2>Hivi ndivyo biashara yako <em>inavyoweza kuonekana.</em></h2>
+  <h2>Tazama kazi ikitembea: <em>tovuti, mfumo na app.</em></h2>
   <div class="work">
-    <figure><span class="tag">MFANO</span><img src="img/mfano_2.jpg" alt="Mfano wa tovuti ya mgahawa" loading="lazy"><figcaption>Tovuti ya mgahawa</figcaption></figure>
-    <figure><span class="tag">MFANO</span><img src="img/mfano_4.jpg" alt="Mfano wa mfumo wa duka" loading="lazy"><figcaption>Mfumo wa duka</figcaption></figure>
-    <figure><span class="tag">MFANO</span><img src="img/mfano_7.jpg" alt="Mfano wa tovuti ya lodge" loading="lazy"><figcaption>Tovuti ya lodge</figcaption></figure>
-    <figure><span class="tag">MFANO</span><img src="img/mfano_8.jpg" alt="Mfano wa majibu ya WhatsApp" loading="lazy"><figcaption>Majibu ya WhatsApp</figcaption></figure>
+    <figure><video src="vid/cafe.mp4" poster="vid/cafe.jpg" muted loop playsinline preload="none"></video><figcaption>Tovuti ya mgahawa <span class="tag">MFANO</span></figcaption></figure>
+    <figure><video src="vid/system.mp4" poster="vid/system.jpg" muted loop playsinline preload="none"></video><figcaption>Mfumo wa duka <span class="tag">MFANO</span></figcaption></figure>
+    <figure><video src="vid/app.mp4" poster="vid/app.jpg" muted loop playsinline preload="none"></video><figcaption>App ya lodge <span class="tag">MFANO</span></figcaption></figure>
   </div>
   <p class="note">Hii ni mifano (concepts) tuliyobuni kuonyesha kazi yetu; majina ya biashara ni ya kubuni, si wateja halisi.</p>
 </div></section>
@@ -194,6 +193,8 @@ footer a{color:var(--mint);font-weight:700}
 <script>
 // WhatsApp number that receives sign-ups (international format, digits only)
 const WA = "255778681585";
+const io = new IntersectionObserver(es => es.forEach(e => { e.isIntersecting ? e.target.play().catch(()=>{}) : e.target.pause(); }), {threshold: .35});
+document.querySelectorAll("video").forEach(v => io.observe(v));
 const f = document.getElementById("f");
 f.addEventListener("submit", e => {
   e.preventDefault();
