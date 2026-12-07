@@ -1,0 +1,144 @@
+<!doctype html><html lang="sw"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#120d06">
+<title>Sam Dred Locks · Mfano wa app</title>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#120d06;--tx:#fbf3e6;--ac:#ffb23f;--gl:color-mix(in srgb,var(--ac) 50%,transparent);--mu:rgba(251,243,230,.58);
+--glow:radial-gradient(300px 260px at 8% 4%,color-mix(in srgb,var(--ac) 24%,transparent),transparent 70%),radial-gradient(320px 300px at 96% 40%,rgba(255,120,80,.14),transparent 70%),radial-gradient(300px 280px at 14% 80%,color-mix(in srgb,var(--ac) 18%,transparent),transparent 70%)}
+*{box-sizing:border-box;margin:0;-webkit-tap-highlight-color:transparent}
+html{background:#0a0703}
+body{font-family:Geist,system-ui,sans-serif;color:var(--tx);font-size:15px;line-height:1.4;background-color:var(--bg);background-image:var(--glow);background-size:100% 1100px;background-repeat:repeat-y;-webkit-font-smoothing:antialiased;max-width:460px;margin:0 auto;min-height:100vh;padding:74px 0 96px;position:relative}
+h1,h2,h3{font-weight:500;letter-spacing:-.035em;line-height:1.05}h1 i,h2 i{font-style:normal;font-weight:300;color:var(--ac)}
+section{display:none;padding:6px 20px 26px}section.show{display:block}
+.g{background:rgba(255,255,255,.055);border:1px solid rgba(255,255,255,.1);border-radius:24px;box-shadow:inset 0 1px 0 rgba(255,255,255,.07),0 18px 46px -18px rgba(0,0,0,.75);backdrop-filter:blur(26px) saturate(1.5);-webkit-backdrop-filter:blur(26px) saturate(1.5)}
+.ph{background-size:cover;background-position:center;background-color:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.1)}
+.mono{font-family:"Geist Mono",monospace;font-weight:500;letter-spacing:-.02em}
+.mu{color:var(--mu)}
+.btn{display:flex;align-items:center;justify-content:center;gap:8px;background:var(--ac);color:var(--bg);font-weight:600;padding:15px 24px;border-radius:99px;box-shadow:0 0 34px var(--gl);margin-top:16px;font-size:16px;cursor:pointer;text-align:center;text-decoration:none}
+.btn.o{background:none;color:var(--tx);box-shadow:none;border:1px solid rgba(255,255,255,.3)}
+.chip{display:inline-block;padding:8px 16px;border-radius:99px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);font-weight:500;white-space:nowrap;cursor:pointer}
+.chip.on{background:var(--ac);color:var(--bg);border-color:var(--ac);box-shadow:0 0 22px var(--gl)}
+svg.i{width:1.2em;height:1.2em;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round;vertical-align:-.22em}
+header{position:fixed;top:0;left:50%;transform:translateX(-50%);width:100%;max-width:460px;z-index:5;height:74px;padding:14px 20px 0;display:flex;justify-content:space-between;align-items:center;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px)}
+header b{font-size:20px;font-weight:600;letter-spacing:-.03em}header b i{font-style:normal;font-weight:300;color:var(--ac)}header small{display:block;font-size:12px;color:var(--mu);font-weight:400;letter-spacing:0}
+header em{width:38px;height:38px;border-radius:50%;background:color-mix(in srgb,var(--ac) 18%,transparent);border:1px solid color-mix(in srgb,var(--ac) 40%,transparent);color:var(--ac);display:grid;place-items:center;font-style:normal;font-weight:600;font-size:14px}
+h1{font-size:29px}h2{font-size:20px;margin:24px 0 12px;display:flex;justify-content:space-between;align-items:baseline}h2 small{font-size:13px;color:var(--ac);font-weight:400;letter-spacing:0;cursor:pointer}
+.promo{height:230px;border-radius:26px;position:relative;overflow:hidden;margin-top:16px;background-position:center 30%}.promo:after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 30%,color-mix(in srgb,var(--bg) 92%,transparent))}
+.promo div{position:absolute;left:18px;right:18px;bottom:16px;z-index:1}.promo b{display:block;font-size:24px;font-weight:500;letter-spacing:-.03em;line-height:1.1}.promo span{font-size:13px;color:var(--mu)}
+.promo em{position:absolute;z-index:1;left:16px;top:16px;font-style:normal;background:var(--ac);color:var(--bg);font-weight:600;font-size:13px;padding:5px 13px;border-radius:99px;box-shadow:0 0 22px var(--gl)}
+.g2{display:grid;grid-template-columns:1fr 1fr;gap:12px}.fd{overflow:hidden;border-radius:22px;cursor:pointer}.fd .ph{height:128px;border:0;background-position:center 35%}.fd div+div{padding:11px 13px 13px;position:relative}
+.fd h3{font-size:15.5px;letter-spacing:-.02em;line-height:1.2}.fd p{font-size:12px;color:var(--mu);margin:2px 0 8px}.fd .mono{font-size:14px;color:var(--ac)}
+.add{position:absolute;right:11px;bottom:11px;width:32px;height:32px;border-radius:50%;background:var(--ac);color:var(--bg);display:grid;place-items:center;box-shadow:0 0 18px var(--gl)}.add svg{width:18px;height:18px;stroke-width:2.4}
+.info{padding:16px;margin-top:20px;display:grid;grid-template-columns:1fr 1fr 1fr;text-align:center;font-size:12px;color:var(--mu)}.info b{display:block;font-size:16px;color:var(--tx);font-weight:500}
+.li{display:grid;grid-template-columns:84px 1fr;gap:13px;padding:10px;margin-bottom:10px;border-radius:20px;position:relative;align-items:center;cursor:pointer}.li .ph{width:84px;height:84px;border-radius:14px;background-position:center 35%}
+.li h3{font-size:16px;letter-spacing:-.02em}.li p{font-size:12.5px;color:var(--mu);margin:3px 30px 7px 0}.li .mono{font-size:14px;color:var(--ac)}
+.cat{font-size:17px;margin:20px 0 10px;font-weight:500;letter-spacing:-.02em}
+.box{padding:16px;margin-top:12px;border-radius:20px}.box h3{font-size:16px;margin-bottom:10px;letter-spacing:-.02em}
+.pay{display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px;font-size:13px;text-align:center}.pay .chip{padding:10px 0}
+.row{display:flex;justify-content:space-between;padding:7px 0;font-size:14px}.row span{color:var(--mu)}.row.t{border-top:1px solid rgba(255,255,255,.12);margin-top:6px;padding-top:12px;font-size:17px}.row.t span{color:var(--tx)}
+.tab{position:fixed;bottom:0;left:50%;transform:translateX(-50%);width:100%;max-width:460px;z-index:5;height:84px;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);border-top:1px solid rgba(255,255,255,.1);display:grid;grid-template-columns:repeat(4,1fr);text-align:center;padding-top:12px;font-size:11.5px;color:var(--mu)}
+.tab span{cursor:pointer}.tab span svg{display:block;margin:0 auto 4px;width:23px;height:23px}.tab span.on{color:var(--ac);font-weight:600}.tab span.on svg{filter:drop-shadow(0 0 8px var(--gl))}
+.cal{display:grid;grid-template-columns:repeat(7,1fr);gap:6px;text-align:center;font-size:14px}.cal span{padding:9px 0;border-radius:12px;cursor:pointer}.cal small{color:var(--mu);font-size:11.5px;padding-bottom:4px}.cal .on{background:var(--ac);color:var(--bg);font-weight:600;box-shadow:0 0 18px var(--gl)}
+.tm{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}.tm .chip{text-align:center;padding:9px 0;font-size:13.5px}
+.gal{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:16px}.gal .ph{height:210px;border-radius:20px;position:relative;overflow:hidden;cursor:pointer;background-position:center 30%}.gal .ph.w{grid-column:1/3;height:250px}.gal span{position:absolute;left:10px;bottom:10px;background:color-mix(in srgb,var(--bg) 70%,transparent);padding:4px 11px;border-radius:99px;font-size:12px;font-weight:500}
+.note{font-size:12px;color:var(--mu);text-align:center;margin-top:14px}
+.dk{margin:8px 20px 0;padding:12px 16px;border-radius:18px;font-size:12.5px;color:var(--mu);text-align:center}.dk b{color:var(--tx);font-weight:500}
+.lb{position:fixed;inset:0;background:rgba(0,0,0,.92);z-index:20;display:none;place-items:center;padding:20px}.lb.show{display:grid}.lb img{max-width:100%;max-height:86vh;border-radius:18px}
+.ok{text-align:center;padding:26px 18px}.ok i{width:62px;height:62px;border-radius:50%;background:var(--ac);color:var(--bg);display:grid;place-items:center;margin:0 auto 14px;box-shadow:0 0 34px var(--gl);font-style:normal}.ok i svg{width:32px;height:32px;stroke-width:2.6}.ok h3{font-size:21px;margin-bottom:6px}.ok p{color:var(--mu);font-size:14px}
+body.cap{width:390px;max-width:none;margin:0;padding:0;min-height:0}html.cap{background:#ff00ff}
+body.cap header{position:static;transform:none;height:92px;padding:44px 20px 0;background:var(--bg)}body.cap .tab{position:static;transform:none;background:var(--bg)}body.cap .dk{display:none}
+</style></head><body>
+<header><b>Sam <i>Dred Locks</i><small>Locs, twist na kusuka</small></b><em>S</em></header>
+
+<section>
+<h1>Nywele zako, <i>mikononi mwa fundi.</i></h1>
+<div class="promo ph" data-w="w4"><em>Wazi leo</em><div><b>Weka nafasi bila kupiga simu</b><span>Chagua mtindo, siku na saa. Tunakuthibitishia papo hapo.</span></div></div>
+<h2>Huduma maarufu <small data-go="2">Ona zote</small></h2>
+<div class="g2" id="pop"></div>
+<div class="info g"><div><b>08–20</b>Kila siku</div><div><b>Mtaa wako</b>Mahali pa saluni</div><div><b>M-Pesa</b>au taslimu</div></div>
+<span class="btn" data-go="4">Weka nafasi sasa</span>
+</section>
+
+<section>
+<h1>Huduma <i>zetu</i></h1><p class="mu" style="margin:6px 0 0;font-size:14px">Gusa huduma ili kuweka nafasi</p>
+<h3 class="cat">Locs</h3><div id="s1"></div>
+<h3 class="cat">Twist na kusuka</h3><div id="s2"></div>
+<h3 class="cat">Nywele fupi</h3><div id="s3"></div>
+<p class="note">Bei hizi ni za mfano. Utaweka bei zako halisi.</p>
+</section>
+
+<section>
+<h1>Kazi <i>zetu</i></h1><p class="mu" style="margin:6px 0 0;font-size:14px">Picha halisi za kazi za Sam Dred Locks</p>
+<div class="gal">
+<div class="ph w" data-w="w2"><span>Kinky twist</span></div>
+<div class="ph" data-w="w4"><span>Boho braids</span></div>
+<div class="ph" data-w="w3"><span>Twist ndefu</span></div>
+<div class="ph" data-w="w5"><span>Locs</span></div>
+<div class="ph" data-w="w1"><span>Nywele fupi</span></div>
+</div>
+<span class="btn" data-go="4">Umeona unaoupenda? Weka nafasi</span>
+</section>
+
+<section>
+<div id="bk">
+<h1>Weka <i>nafasi</i></h1><p class="mu" style="margin:6px 0 14px;font-size:14px">Chagua siku na saa, tunakuthibitishia papo hapo</p>
+<div class="li g" id="sel" data-go="2"></div>
+<div class="box g"><h3 id="mon"></h3><div class="cal" id="cal"></div></div>
+<div class="box g"><h3><svg class="i" viewBox="0 0 24 24"><path d="M12 3a9 9 0 1 0 .01 0 M12 7v5l3.5 2"/></svg> Saa zilizo wazi</h3><div class="tm" id="tm"><span class="chip">09:00</span><span class="chip on">10:30</span><span class="chip">13:00</span><span class="chip">15:30</span></div></div>
+<div class="box g"><h3>Njia ya malipo</h3><div class="pay" id="pay"><span class="chip on">M-Pesa</span><span class="chip">Airtel</span><span class="chip">Saluni</span></div></div>
+<div class="box g"><div class="row"><span id="rn"></span><b class="mono" id="rp"></b></div><div class="row"><span>Malipo ya awali</span><b class="mono">10,000</b></div><div class="row t"><span>Utalipa saluni</span><b class="mono" id="rr"></b></div></div>
+<span class="btn" id="go"></span>
+</div>
+<div id="done" style="display:none">
+<div class="ok g"><i><svg class="i" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></i><h3>Nafasi imewekwa</h3><p id="sum"></p></div>
+<p class="note">Huu ni mfano. Kwenye app halisi, wewe unapata taarifa ya nafasi hii papo hapo kwenye simu yako, na mteja anapata ukumbusho.</p>
+<span class="btn o" id="again">Weka nafasi nyingine</span>
+</div>
+</section>
+
+<div class="dk g">Mfano wa app yako · umetengenezwa na <b>Digital Kings 👑</b></div>
+<div class="tab"><span data-go="1" data-i="home">Nyumbani</span><span data-go="2" data-i="menu">Huduma</span><span data-go="3" data-i="star">Kazi zetu</span><span data-go="4" data-i="clock">Nafasi</span></div>
+<div class="lb" id="lb"><img alt=""></div>
+<script>
+const IC={plus:'M12 5v14 M5 12h14',arrow:'M5 12h14 M13 6l6 6-6 6',home:'M3 11l9-8l9 8 M5 10v10h14V10',menu:'M4 6h16 M4 12h16 M4 18h10',clock:'M12 3a9 9 0 1 0 .01 0 M12 7v5l3.5 2',star:'M12 3l2.7 5.6 6.1.8-4.5 4.3 1.1 6.1L12 16.9 6.6 19.8l1.1-6.1L3.2 9.4l6.1-.8z'};
+const ic=n=>'<svg class="i" viewBox="0 0 24 24"><path d="'+IC[n]+'"/></svg>';
+const S=[
+{n:'Kuanzisha dreadlocks',d:'Saa 3 · kuosha kunajumuishwa',p:40000,w:'w5',c:1,s:'Locs mpya, mwanzo mzuri'},
+{n:'Retwist ya locs',d:'Saa 1.5 · kuosha na mafuta',p:20000,w:'w5',c:1},
+{n:'Kuosha na kutunza locs',d:'Dakika 45 · mafuta ya asili',p:10000,w:'w5',c:1},
+{n:'Kinky twist',d:'Saa 3 · rasta zinajumuishwa',p:35000,w:'w2',c:2,s:'Twist nene, nyepesi kichwani'},
+{n:'Twist ndefu',d:'Saa 4 · unachagua urefu',p:40000,w:'w3',c:2,s:'Mistari safi, inadumu wiki 6'},
+{n:'Boho braids',d:'Saa 5 · ncha za mawimbi',p:60000,w:'w4',c:2,s:'Ncha za mawimbi, rangi yako'},
+{n:'Kutengeneza nywele fupi',d:'Saa 1 · kukata na kuseti',p:15000,w:'w1',c:3}];
+const f=n=>n.toLocaleString('en-US');
+const q=(s,r=document)=>r.querySelector(s),qa=(s,r=document)=>[...r.querySelectorAll(s)];
+const sp=new URLSearchParams(location.search),CAP=sp.get('p');
+if(CAP){document.body.classList.add('cap');document.documentElement.classList.add('cap')}
+q('#pop').innerHTML=[3,5,4,0].map(i=>'<div class="fd g" data-s="'+i+'"><div class="ph" data-w="'+S[i].w+'"></div><div><h3>'+S[i].n+'</h3><p>'+S[i].s+'</p><span class="mono">TSh '+f(S[i].p)+'</span><span class="add">'+ic('arrow')+'</span></div></div>').join('');
+[1,2,3].forEach(c=>{q('#s'+c).innerHTML=S.map((s,i)=>s.c==c?'<div class="li g" data-s="'+i+'"><div class="ph" data-w="'+s.w+'"></div><div><h3>'+s.n+'</h3><p>'+s.d+'</p><span class="mono">TSh '+f(s.p)+'</span></div><span class="add">'+ic('plus')+'</span></div>':'').join('')});
+qa('[data-w]').forEach(e=>e.style.backgroundImage='url('+e.dataset.w+'.jpg)');
+qa('[data-i]').forEach(e=>e.insertAdjacentHTML('afterbegin',ic(e.dataset.i)));
+const secs=qa('section'),tabs=qa('.tab span');
+function go(n){secs.forEach((s,i)=>s.classList.toggle('show',i==n-1));tabs.forEach((t,i)=>t.classList.toggle('on',i==n-1));if(!CAP)scrollTo(0,0)}
+let cur=3,day=null;const DN=['Jumapili','Jumatatu','Jumanne','Jumatano','Alhamisi','Ijumaa','Jumamosi'],DS=['J2','J3','J4','J5','Al','Ij','J1'],MN=['Januari','Februari','Machi','Aprili','Mei','Juni','Julai','Agosti','Septemba','Oktoba','Novemba','Desemba'];
+const base=CAP?new Date(2026,11,8):new Date();
+const days=[...Array(14)].map((_,i)=>{const d=new Date(base);d.setDate(d.getDate()+i);return d});
+q('#mon').textContent=MN[days[0].getMonth()]+' '+days[0].getFullYear();
+q('#cal').innerHTML=days.slice(0,7).map(d=>'<small>'+DS[d.getDay()]+'</small>').join('')+days.map((d,i)=>'<span data-d="'+i+'">'+d.getDate()+'</span>').join('');
+function draw(){const s=S[cur];q('#sel').innerHTML='<div class="ph" style="background-image:url('+s.w+'.jpg)"></div><div><h3>'+s.n+'</h3><p>'+s.d+'</p><span class="mono">TSh '+f(s.p)+'</span></div>';
+q('#rn').textContent=s.n;q('#rp').textContent=f(s.p);q('#rr').textContent='TSh '+f(s.p-10000>0?s.p-10000:0);
+qa('#cal span').forEach((e,i)=>e.classList.toggle('on',i==day));const d=days[day];q('#go').textContent='Thibitisha · '+DN[d.getDay()]+' '+d.getDate()+', '+q('#tm .on').textContent}
+day=1;draw();
+document.addEventListener('click',e=>{const t=e.target;let x;
+if(x=t.closest('.gal .ph')){q('#lb img').src=x.dataset.w+'.jpg';q('#lb').classList.add('show');return}
+if(t.closest('#lb')){q('#lb').classList.remove('show');return}
+if(x=t.closest('[data-s]')){cur=+x.dataset.s;draw();q('#bk').style.display='';q('#done').style.display='none';go(4);return}
+if(x=t.closest('[data-d]')){day=+x.dataset.d;draw();return}
+if(x=t.closest('#tm .chip,#pay .chip')){qa('.chip',x.parentNode).forEach(c=>c.classList.toggle('on',c==x));draw();return}
+if(t.closest('#go')){const d=days[day];q('#sum').innerHTML='<b style="color:var(--tx)">'+S[cur].n+'</b><br>'+DN[d.getDay()]+' '+d.getDate()+' '+MN[d.getMonth()]+', saa '+q('#tm .on').textContent+'<br>Malipo: '+q('#pay .on').textContent;q('#bk').style.display='none';q('#done').style.display='';scrollTo(0,0);return}
+if(t.closest('#again')){q('#bk').style.display='';q('#done').style.display='none';go(2);return}
+if(x=t.closest('[data-go]')){go(+x.dataset.go)}});
+go(+CAP||1);
+</script></body></html>
